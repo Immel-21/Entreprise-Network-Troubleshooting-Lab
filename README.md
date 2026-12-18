@@ -2,7 +2,7 @@
 
 A structured **OSI Layer 1–7 Network Incident Response Lab** demonstrating systematic fault isolation, root cause analysis (RCA), and verification across a dual-site enterprise WAN/LAN topology (**Cape Town HQ**, **Bellville Branch**, and **ISP Edge**).
 
-![Network Topology Overview](evidence/topology-overview.png)
+![Network Topology Overview](Evidences/topology-overview.png)
 
 ---
 
@@ -31,7 +31,7 @@ A structured **OSI Layer 1–7 Network Incident Response Lab** demonstrating sys
    switchport trunk allowed vlan add 20
   ```
 * **Verification Evidence:**
-  ![Ticket 1 Trunk Fix](evidence/ticket1-trunk-fix.png)
+  ![Ticket 1 Trunk Fix](Evidences/ticket1-trunk-fix.png)
 
 ---
 
@@ -45,7 +45,7 @@ A structured **OSI Layer 1–7 Network Incident Response Lab** demonstrating sys
    no ip ospf hello-interval 15
   ```
 * **Verification Evidence:**
-  ![Ticket 2 OSPF Neighbor Fix](evidence/ticket2-ospf-neighbor-fix.png)
+  ![Ticket 2 OSPF Neighbor Fix](Evidences/ticket2-ospf-neighbor-fix.png)
 
 ---
 
@@ -59,7 +59,7 @@ A structured **OSI Layer 1–7 Network Incident Response Lab** demonstrating sys
    no 5
   ```
 * **Verification Evidence:**
-  ![Ticket 3 ACL Hitcount Fix](evidence/ticket3-acl-hitcount-fix.png)
+  ![Ticket 3 ACL Hitcount Fix](Evidences/ticket3-acl-hitcount-fix.png)
 
 ---
 
@@ -75,7 +75,7 @@ A structured **OSI Layer 1–7 Network Incident Response Lab** demonstrating sys
    ip nat inside
   ```
 * **Verification Evidence:**
-  ![Ticket 4 NAT Translations](evidence/ticket4-nat-translations.png)
+  ![Ticket 4 NAT Translations](Evidences/ticket4-nat-translations.png)
 
 ---
 
