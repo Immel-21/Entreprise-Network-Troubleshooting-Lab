@@ -45,7 +45,7 @@ A structured **OSI Layer 1–7 Network Incident Response Lab** demonstrating sys
    no ip ospf hello-interval 15
   ```
 * **Verification Evidence:**
-  ![Ticket 2 OSPF Neighbor Fix](Evidences/ticket2-ospf-neighbor-fix.png)
+  ![Ticket 2 OSPF Neighbor Fix](Evidences/ticket2-ospf-neighbor-fix.PNG)
 
 ---
 
@@ -59,7 +59,7 @@ A structured **OSI Layer 1–7 Network Incident Response Lab** demonstrating sys
    no 5
   ```
 * **Verification Evidence:**
-  ![Ticket 3 ACL Hitcount Fix](Evidences/ticket3-acl-hitcount-fix.png)
+  ![Ticket 3 ACL Hitcount Fix](Evidences/ticket3-acl-hitcount-fix.PNG)
 
 ---
 
